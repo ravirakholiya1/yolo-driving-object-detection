@@ -1,0 +1,7 @@
+Device: mps
+Images processed: 22
+Average inference time: 4.7 ms per image
+Detections per class:
+  car            55
+  person         6
+  truck          1
